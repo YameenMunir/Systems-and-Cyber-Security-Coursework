@@ -115,6 +115,8 @@ Security Concerns & Mitigation Strategies
 ├── README.md
 ├── report/
 │   └── 4214293_Yameen_Munir-coursework_report.docx
+├── specs/
+│   └── Coursework_Specs_CSI_6_SCS_2526.pdf
 ├── evidence/
 │   ├── screenshots/
 │   │   ├── network-setup/
